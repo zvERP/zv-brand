@@ -3,7 +3,7 @@
 {
     "name": "Brand Journal",
     "summary": "Assign journals to brands and auto-apply on invoices",
-    "version": "16.0.1.1.0",
+    "version": "18.0.1.0.0",
     "author": "zvERP",
     "category": "Accounting",
     "license": "AGPL-3",
