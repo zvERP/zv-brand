@@ -1,0 +1,45 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: brand_journal\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: Galician\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: brand_journal
+#: model:ir.model,name:brand_journal.model_res_brand
+msgid "Brand"
+msgstr "Marca"
+
+#. module: brand_journal
+#: model:ir.model.fields,field_description:brand_journal.field_res_brand__journal_id
+msgid "Customer Invoice Journal"
+msgstr "Diario de facturas de cliente"
+
+#. module: brand_journal
+#: model:ir.model,name:brand_journal.model_account_move
+msgid "Journal Entry"
+msgstr "Asento contable"
+
+#. module: brand_journal
+#: model:ir.model.fields,help:brand_journal.field_res_brand__purchase_journal_id
+msgid "Purchase journal to use for vendor bills created with this brand."
+msgstr ""
+"Diario de compras que se usará para as facturas de provedor creadas con esta"
+" marca."
+
+#. module: brand_journal
+#: model:ir.model.fields,help:brand_journal.field_res_brand__journal_id
+msgid "Sales journal to use for customer invoices created with this brand."
+msgstr ""
+"Diario de vendas que se usará para as facturas de cliente creadas con esta "
+"marca."
+
+#. module: brand_journal
+#: model:ir.model.fields,field_description:brand_journal.field_res_brand__purchase_journal_id
+msgid "Vendor Bill Journal"
+msgstr "Diario de facturas de provedor"
